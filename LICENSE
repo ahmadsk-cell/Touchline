@@ -1,75 +1,164 @@
+TOUCHLINE PERSONAL USE AND MOD REUSE LICENCE
+Version 1.0
+
 Required Notice: Copyright 2026 ahmadsk-cell (https://github.com/ahmadsk-cell)
 
-# PolyForm Noncommercial License 1.0.0
+You may play with Touchline and modify your own copy for personal,
+noncommercial use. You need my prior written permission to put my code
+in another mod or to share it with anyone else. If I approve a release,
+you must visibly credit Touchline both in the product and on its download
+pages. Giving credit alone does not give you permission.
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+1. What this licence covers
 
-## Acceptance
+"I" and "me" mean the Touchline rights holder identified above. "You"
+means the person or organisation relying on this licence.
 
-In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+"Touchline Code" means the copyrightable software that I own or have
+authority to license and that I provide under this licence. It includes
+source code, scripts, modules, libraries, compiled code and embedded
+instruction sequences, in whole or in part. The same conditions apply
+to the portions of that code retained or adapted in modified versions,
+including translations into another programming language.
 
-## Copyright License
+"Another project" includes another mod, companion app, plugin, game
+overlay, tool, library, fork offered to others or mod pack.
 
-The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
+This licence applies to copies expressly offered under it. It does not
+replace permissions already granted under an earlier licence or a separate
+agreement. Third-party material remains subject to its own terms. Where I
+modified another author's work, this licence covers only the contributions
+I have authority to license. You must obtain any other permissions needed.
 
-## Distribution License
+2. Personal use and private modifications
 
-The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
+I grant you a worldwide, royalty-free, non-exclusive right to install,
+run, study, back up and modify Touchline for your own private,
+noncommercial use. You may fix bugs, change the interface, translate
+your copy or adapt it to your own game setup. You may keep those changes
+private. You do not have to publish them or add a new credits screen
+to your personal copy.
 
-## Notices
+You may run independently made mods alongside Touchline. You may also
+share a link to my official release without copying or hosting its files.
 
-You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
+3. When you need written permission
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+Before doing any of the following, you must obtain my written permission
+under section 4, even if no money changes hands.
 
-## Changes and New Works License
+  a. Copy, port, adapt, embed or otherwise incorporate Touchline Code
+     into another project, including during private development.
 
-The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+  b. Give anyone else a copy of Touchline Code, changed or unchanged.
+     This includes sharing a modified build with friends or testers,
+     publishing a fork, rehosting a release, bundling a module in an
+     installer, and distributing a patch that contains Touchline Code.
 
-## Patent License
+  c. Use Touchline Code commercially, including selling it, charging
+     for access or including it in a paid product or paid membership.
 
-The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+Changing names, branding, file formats or packaging does not remove
+these conditions. Permission to distribute a free version does not
+include permission for commercial use.
 
-## Noncommercial Purposes
+This licence does not restrict independently written code that copies
+no protected Touchline expression, including independently developed
+compatibility tools. It makes no claim to ownership of ideas, facts,
+game addresses or functionality as such. It does not limit any right
+you have under applicable law independently of this licence.
 
-Any noncommercial purpose is a permitted purpose.
+4. What counts as written permission
 
-## Personal Uses
+Permission must be an affirmative written approval from me or my
+authorised representative. A signed document, email or verifiable
+message from an account I control can qualify. It must identify the
+recipient, the project, the Touchline Code covered and the permitted
+uses. Permission to develop does not by itself allow distribution.
+Commercial use must be expressly authorised.
 
-Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+Approval is limited to its stated scope, including any versions,
+channels or time limits it specifies. It cannot be transferred or
+sublicensed unless expressly authorised. Silence, access to source
+code, an unanswered request and credit are not approval.
 
-## Noncommercial Organizations
+5. Visible credit is a condition of permission
 
-Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+For every authorised distribution of Touchline Code, on its own or in
+another project, you must provide both forms of credit below.
+The in-product requirement applies to each build supplied to another
+person, including test builds. The page requirement applies wherever
+you offer that build for download.
 
-## Fair Use
+Display this wording, replacing the bracketed instruction with an
+accurate list of the features or modules used.
 
-You may have "fair use" rights for the software under the law. These terms do not limit them.
+  Includes code from Touchline by ahmadsk-cell.
+  [Name the Touchline features or modules used.]
+  https://github.com/ahmadsk-cell
 
-## No Other Rights
+You may translate the credit faithfully. Preserve the names Touchline
+and ahmadsk-cell and the full URL. Make the URL clickable where the
+platform supports links.
 
-These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+  a. In the product. Put the credit on the main screen or on a clearly
+     labelled About or Credits screen accessible from the main menu
+     or settings. It must remain available during ordinary use. For a
+     mod without its own interface, agree with me in writing before
+     distribution on an equivalent visible location in the host game,
+     mod manager or launcher. Without an approved visible location,
+     you may not distribute that mod.
 
-## Patent Defense
+  b. On download pages. Put the credit in the main visible description
+     of every download page, release post, repository release, storefront
+     listing or mirror you publish, control or authorise. Place it before
+     or next to the download link or button where the platform allows.
+     It must be visible before download without expanding a hidden section
+     or opening another document. Where a platform fixes the button at
+     the top, put the credit at the start of the visible description.
 
-If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+Use readable text, normal contrast and a size at least as large as the
+surrounding body text. Keep the credit visible for as long as you offer
+the build. A source comment, README, licence file, changelog, installer
+screen or temporary splash screen alone cannot satisfy either requirement.
 
-## Violations
+A direct file transfer with no download page must include the same credit
+in a message visible to the recipient before transfer. This does not
+replace the in-product credit or excuse missing credit on an existing
+download page.
 
-The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+6. Notices and downstream use
 
-## No Liability
+Keep the copyright, licence and third-party notices in the files you
+reuse. Include a readable copy of this licence with every authorised
+distribution, including binary-only builds. Identify your changes and
+distinguish them from the original work. Do not present my work as your
+own or imply that I endorse your project.
 
-***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+Recipients of an authorised copy receive the personal-use rights in
+section 2 directly from me for the included Touchline Code. They do not
+inherit your permission to reuse or redistribute it. You retain your
+rights in your own contributions.
 
-## Definitions
+7. Limits and termination
 
-The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
+All rights not expressly granted are reserved. The permissions in this
+licence are conditional on compliance. If you breach a condition, your
+rights under this licence end automatically. Stop the unauthorised use
+and remove any unauthorised downloads you control. Contact me for written
+reinstatement before resuming. Termination does not cancel the independent
+rights of recipients who comply with this licence.
 
-**You** refers to the individual or entity agreeing to these terms.
+8. Warranty and liability
 
-**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+To the extent permitted by law, Touchline is provided as is, without
+warranties of any kind. To the extent permitted by law, I am not liable
+for loss or damage arising from its use, including loss of game saves
+or data. Nothing here excludes rights or liability that applicable law
+does not allow the parties to exclude.
 
-**Your licenses** are all the licenses granted to you for the software under these terms.
+Permission requests
 
-**Use** means anything you do with the software requiring one of your licenses.
+Use a contact channel published by ahmadsk-cell on the official
+Touchline project or at https://github.com/ahmadsk-cell. Include the
+details listed in section 4 and your proposed credit locations.

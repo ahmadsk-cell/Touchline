@@ -57,7 +57,14 @@ Touchline is free and always will be. If you would like to support it, you can
 
 ## License
 
-Free for personal, non-commercial use under the
-[PolyForm Noncommercial License 1.0.0](LICENSE).
+From version 1.2.1, Touchline is under the
+[Touchline Personal Use and Mod Reuse Licence v1.0](LICENSE). Versions up to
+1.2.0 keep the licence they were released with.
+
+Touchline is free for personal, noncommercial use. You may modify your private
+copy. To reuse Touchline code in another project or share a copy, including a
+free mod or a renamed module, get prior written permission from ahmadsk-cell.
+Authorised releases must credit Touchline in the product and on every download
+page. See the Touchline Personal Use and Mod Reuse Licence v1.0 for full terms.
 
 Fan-made. Not affiliated with Konami, SmokePatch or the Football Life team.
